@@ -1,13 +1,13 @@
 {
   "formato": 1,
   "canal": "producao",
-  "id": "fd913a7b5d9b",
+  "id": "109cbcd72dc7",
   "digitalNativa": "6033df3ec94d4919308e7c6f99e52b4074566e9fae443ee2825abe33c91f831b",
   "apkMinimo": 17,
-  "url": "https://github.com/RogerCosta25/oasis-android/releases/download/web-fd913a7b5d9b/camada-web.zip",
-  "sha256": "6c026e10bd0cebce97d997e67cda25dcc77b55b9881f417d16aa2bd4edcff95b",
-  "assinatura": "Au6yFS9VvCWlB314aiWNEynb9klVA7UdvnO8w9jvNs/kgGbVGvr0HsDaCsdQDLGqhmoZfJy+r712BW7+Kja/N8CLOb2RLIgDMaQuEANldzOzF93arCzi+BP/2zE/M/q7EMIHPLl7Q5P6drnPiXa+XpIYLP4AS0NypnhlC1f09CBwwC7fs/9qYblz4PRBDEvUNTPN2N4YfhVZqD5EvWei0E3x1WNn5G/mvxAS6M8JxboIgGcempNbR0Ch+iJGtOZYuA5z78OcilWH7zMnLIxCh1lqNMEHB2sNm66Jdva51MDdJ5sS412iHvb1w5oFn66ZgSOcrzRn5ftrtZDJfxDve1Hqb9VLdthg/7lvV70AxweoR14Ld25J5N/qaKLs7xkN2xz8Md9UXiX+UF9gCReP2q2YxQ6HE1DEhKwxbKl0nqMmJkxFVGPEoTw1rVt2gbKepGvTJrJayFcqUGky4/4spl7biyniMexdhqB5rU8Vw9/d9x4sMS1OhdLnDypSYFhT",
-  "commit": "caf921f",
-  "publicadoEm": "2026-12-02T15:03:31.677Z",
+  "url": "https://github.com/RogerCosta25/oasis-android/releases/download/web-109cbcd72dc7/camada-web.zip",
+  "sha256": "1600e0c5ffb57a135120bc49b3b8f863b6ff399c28e97fd8e530d82771092367",
+  "assinatura": "fiQ2o7gjUvGpWWudLtuooym/92VAA+m9C7mMDRC9hQSqYJKQEBcKOClN3ZIxCI7gleUh3IUkuDotyspvo+KDMvT0UC/9/Uf7hd1FHOkvZOSbVgKtOgQ4pbMe95pVNWfpxKgTDdApivcJu0hbcKtrzlZ6ipmAtkKS1rYayVPeY/KSbyne2OWPk9HEXxGkm0K7W0VweMxHsgArX+H7mia6Q0ipUUaL1rmW+cHlA00KhHytLv+NbPCkaAHIiciUykDNaiv+7HK+gyzj8eOhx6/n6mkHxYNWfFGGpBswjXZ9ROb0P1i50ihT9Qx0yCa0Xdmvni6n7IB9ceVH3pfS5qgwVs3iYechJSsUVE2jonxAGPfmSQFqbYVN/Q9LSELzMSVMAmFagOsyP3OXN8I5d6ui0SAC0+f0V8Ksla8vS+dJ6rB+0Jjbe7Y8XVGb3JohC5/y9/KiFOYDM0nOGSagPDh3QJR5OUnX+DcVNQPzYcI3+tmUzXXiCA648poO/Fw8b+Sr",
+  "commit": "971f7e6",
+  "publicadoEm": "2026-12-05T17:06:13.333Z",
   "fixado": false
 }
